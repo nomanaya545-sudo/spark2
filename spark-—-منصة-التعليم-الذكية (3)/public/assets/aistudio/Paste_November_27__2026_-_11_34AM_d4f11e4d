@@ -1,0 +1,988 @@
+
+# SPARK – COMPLETE PLATFORM UPDATE AND UI MODIFICATION SPECIFICATION
+
+## 1. CRITICAL INSTRUCTIONS – READ FIRST
+
+You are working on an EXISTING SPARK educational platform project.
+
+DO NOT create a new project.
+DO NOT start from scratch.
+DO NOT replace the existing project.
+DO NOT delete the existing codebase.
+DO NOT rebuild existing screens unnecessarily.
+
+Your task is to UPDATE AND IMPROVE THE EXISTING SPARK PROJECT according to the requirements below.
+
+Before making any changes:
+
+1. Inspect the existing project structure and source code.
+2. Understand the existing pages, components, navigation, styling, and functionality.
+3. Identify exactly which parts need modification.
+4. Identify which parts must remain unchanged.
+
+PRESERVATION RULE:
+
+Only modify the screens, components, and features explicitly mentioned in this specification.
+
+Preserve all other existing pages, components, navigation, functionality, and styling.
+
+Do not unnecessarily redesign, rewrite, remove, or alter any existing feature that is not explicitly requested to change.
+
+If a requested change affects an existing component, modify only the necessary parts while preserving its other functionality.
+
+If something is unclear or conflicts with existing functionality, ask for clarification instead of making destructive assumptions.
+
+Do not remove working functionality simply because you are updating the interface.
+
+The objective is to evolve the existing SPARK platform, not replace it.
+
+## 2. PROJECT OVERVIEW
+
+SPARK is a smart interactive educational platform designed for school students in Yemen, covering Grades 1–12 and following the Yemeni school curriculum.
+
+The platform provides:
+
+- Personalized daily study planning.
+- Interactive AI-assisted lessons.
+- Subject-specific educational activities and games.
+- Lesson-based assessments.
+- Academic progress tracking.
+- A visual learning journey.
+- A reward system.
+- A personal virtual garden.
+- A parent monitoring dashboard.
+- Voice and text interaction.
+- Platform news and announcements.
+
+The current delivery is focused on updating and completing the user interface.
+
+Do not connect real AI agents, backend services, databases, or external APIs at this stage.
+
+Do not implement real voice recognition, speech generation, or real push notifications.
+
+Use representative sample content and visual placeholders where necessary.
+
+Keep the existing project organized and prepare it for future development.
+
+## 3. VISUAL IDENTITY AND COLORS
+
+The platform has three permanent official colors:
+
+- Soft Blue: #A2BAD6
+- Warm Cream: #F7EBD5
+- Dark Navy/Slate: #2C3C4B
+
+CRITICAL COLOR RULE:
+
+NEVER CHANGE THE PLATFORM'S THREE OFFICIAL COLORS.
+
+The official SPARK logo is attached as a reference image.
+
+Change ONLY the colors of the logo to match the platform's three official colors.
+
+Preserve the original logo's:
+- Shape.
+- Symbols.
+- Structure.
+- Typography.
+- Brand identity.
+
+Do not redesign or replace the logo.
+
+The logo must adapt to the platform's colors, NOT the platform adapting to the logo's original colors.
+
+Use the existing platform color palette consistently throughout all screens.
+
+DESIGN STYLE:
+
+- Modern, friendly, and welcoming.
+- Suitable for children and teenagers.
+- Simple, clean, and visually appealing.
+- Rounded cards and soft visual elements.
+- Smooth and subtle animations.
+- Clear visual hierarchy.
+- Readable Arabic typography.
+- No unnecessary visual clutter.
+
+The interface must be entirely in Arabic and use RTL layout.
+
+Ensure responsive behavior on:
+- Desktop.
+- Tablets.
+- Mobile phones.
+
+## 4. SPARK ROBOT MASCOT
+
+Preserve the existing SPARK 3D robot mascot and its visual identity.
+
+The robot should remain friendly and consistent, using the platform's blue, cream, and navy colors.
+
+Use it appropriately in:
+- The pre-login landing page.
+- The main student dashboard.
+- The interactive tutor interface.
+- Relevant educational interactions.
+
+Do not overuse the mascot.
+
+Do not replace it with a different character.
+
+## 5. PRE-LOGIN LANDING PAGE
+
+This is one of the most important screens because it must attract younger students and encourage them to explore SPARK.
+
+Preserve and improve the existing landing page according to these requirements.
+
+DESIGN:
+
+- Minimize long text.
+- Avoid large paragraphs.
+- Use a light, simple, visually engaging design.
+- Prioritize illustrations and interactive visual elements.
+- Make the interface exciting and welcoming for younger students.
+
+INTERACTIVE ICONS:
+
+Include attractive animated interactive icons.
+
+When the user hovers over an icon with a mouse, display a short informational description.
+
+When the mouse moves away, hide the description.
+
+On mobile devices, use touch interaction to reveal the information and allow it to disappear when the interaction ends or the user taps elsewhere.
+
+Keep animations smooth and lightweight.
+
+Include a clear entry button leading to the login and registration experience.
+
+Also include a button titled:
+
+"جديد المنصة والأخبار"
+
+This button should open the platform news and updates section.
+
+Do NOT add an introductory onboarding tour.
+
+## 6. LOGIN AND STUDENT REGISTRATION
+
+Preserve the existing login and registration flow where possible, and apply the following requirements.
+
+GRADE SELECTION:
+
+The student must select a school grade from Grade 1 to Grade 12.
+
+Display only the subjects relevant to the selected grade according to the Yemeni curriculum.
+
+GUARDIAN QUESTION:
+
+During registration, ask:
+
+"هل يوجد شخص يتابع تقدمك الدراسي؟"
+
+If the student selects YES:
+- Display an input field requesting the guardian's email address.
+
+If the student selects NO:
+- Do not display the guardian email field.
+- Allow the student to continue.
+
+MULTIPLE STUDENT ACCOUNTS:
+
+Support multiple separate student accounts on the same device.
+
+For example, siblings may use the same phone.
+
+Each student must have separate:
+- Learning progress.
+- Grades.
+- Study schedules.
+- Assessment results.
+- Garden.
+- Academic information.
+
+For the current delivery, represent these features through the existing interface and sample states without implementing real authentication.
+
+## 7. DAILY AI PLANNING CONVERSATION
+
+IMPORTANT:
+
+After the student logs in, the first screen must be a conversational daily planning interface.
+
+Do NOT immediately open the main dashboard.
+
+The student should interact with the smart assistant through a natural conversation similar to the current ChatGPT conversation interface.
+
+The conversation should include:
+
+- AI messages.
+- Student messages.
+- Text input.
+- Microphone button.
+- Send button.
+- Clear conversational layout.
+
+Both text and voice interaction are essential.
+
+For this current stage, the microphone is a visual placeholder only.
+
+PLANNING QUESTIONS:
+
+The conversation should gather information about:
+
+- What the student studied previously.
+- Which lessons have already been completed.
+- Which lessons remain unfinished.
+- Difficult lessons and subjects.
+- Upcoming examinations.
+- Homework and assignments.
+- Subjects requiring more attention.
+- Available daily study time.
+- Other relevant academic circumstances.
+
+The planning conversation should be adaptive in the future, not a rigid repetitive questionnaire.
+
+DAILY SESSION RULE:
+
+The planning conversation appears only the first time the student enters the platform each day.
+
+If the student leaves and returns on the same day, do not repeat it.
+
+The next day, begin a new daily planning session.
+
+Use previously collected information to avoid asking unnecessary repeated questions.
+
+FUTURE AI BEHAVIOR:
+
+The future Explanation and Interaction Agent should understand the student's answers.
+
+If an answer is unclear, it should ask for clarification or rephrase the question.
+
+If the answer is clear, it should continue naturally.
+
+For this stage, use representative conversation examples and simulated states only.
+
+Do not implement actual AI understanding.
+
+## 8. DAILY STUDY SCHEDULE
+
+After the planning conversation, display a personalized daily study schedule.
+
+The schedule must be based on:
+
+- Available daily study time.
+- Upcoming examinations.
+- Homework.
+- Previous academic progress.
+- Unfinished lessons.
+- Student difficulties.
+- Subject priorities.
+
+The schedule must be daily, not weekly.
+
+Each task must display:
+
+- Subject.
+- Lesson or task name.
+- Specific scheduled time.
+- Duration.
+- Status.
+
+Possible statuses:
+
+- Not started.
+- In progress.
+- Completed.
+
+STUDENT EDITING PERMISSIONS:
+
+The student must be able to:
+
+- Change task times.
+- Change task durations.
+- Reorder tasks.
+- Add new tasks.
+- Delete tasks that are not high priority.
+
+HIGH-PRIORITY TASKS:
+
+The student must not be able to delete essential high-priority tasks.
+
+If the student tries to delete one, display a message explaining the actual reason for its priority.
+
+Possible reasons:
+
+- An examination is approaching.
+- An important assignment remains unfinished.
+- The student has difficulty understanding a particular lesson.
+- The lesson is necessary for understanding upcoming lessons.
+
+Example message:
+
+"لا يُنصح بحذف هذه المهمة! لديك اختبار في مادة الرياضيات غدًا، ولذلك من المهم أن تنجز هذا الدرس اليوم حتى تكون مستعدًا للاختبار."
+
+ADDED TASKS:
+
+Allow the student to add new tasks as long as they do not negatively affect essential priorities or overload the daily schedule.
+
+After reviewing the schedule, display a prominent button:
+
+"ابدأ يومي الدراسي"
+
+Clicking it should take the student to the main dashboard.
+
+UNFINISHED TASKS:
+
+On the following day, the AI should reassess unfinished tasks during the next daily planning conversation.
+
+Do NOT automatically copy every unfinished task into the next day's schedule.
+
+The AI should reconsider their importance based on:
+- New academic information.
+- Upcoming examinations.
+- Student progress.
+- Available study time.
+- Current priorities.
+
+The student must not be able to restart the daily planning conversation manually during the same day.
+
+## 9. MAIN STUDENT DASHBOARD
+
+Preserve the existing dashboard design and its main visual structure.
+
+Use the existing dashboard as the primary reference.
+
+Do not unnecessarily redesign it.
+
+The dashboard should contain:
+
+- Student greeting.
+- SPARK robot mascot.
+- Daily schedule.
+- Subject cards.
+- Academic progress.
+- Learning path access.
+- Parent dashboard access.
+- Platform news and updates.
+
+LOGO POSITION:
+
+Place the adapted official SPARK logo in the upper-right area of the dashboard, exactly in the position indicated by the green circle in the supplied reference screenshot.
+
+Do not change the platform's colors.
+
+PLATFORM NEWS AND UPDATES:
+
+Add a separate news and updates section in the lower part of the dashboard, near the parent dashboard.
+
+It may appear above or below the parent dashboard depending on the best visual arrangement.
+
+IMPORTANT:
+
+The news section must be independent.
+
+It must NOT be part of the parent dashboard.
+
+For now, it may be empty.
+
+Create its visual structure so platform news, announcements, and updates can be added later.
+
+## 10. SUBJECT PAGES AND TABS
+
+Preserve the existing subject cards and navigation style.
+
+Subjects must correspond to the student's grade and the Yemeni curriculum.
+
+Each subject must have its own dedicated page containing these tabs:
+
+1. شرح الدروس التفاعلي
+2. الكتاب الدراسي
+3. الأنشطة والألعاب
+4. الاختبارات والتقييم
+5. التقدم الدراسي
+6. المختبر (only for relevant science subjects)
+
+IMPORTANT:
+
+Activities and games must remain inside each subject page.
+
+Do NOT create a separate top-level activities section.
+
+REMOVE COMPLETELY:
+
+- The old "أقسام مخصصة" section.
+- Quran.
+- Islamic Education.
+
+These sections must not appear anywhere in the platform.
+
+## 11. SCIENCE LABORATORY
+
+The virtual laboratory must be inside the relevant subject page.
+
+For grades where science is taught as one subject:
+
+- Add a laboratory tab inside Science.
+- Title: "مختبر العلوم".
+
+For secondary grades where science is divided into separate subjects:
+
+- Physics: "مختبر الفيزياء".
+- Chemistry: "مختبر الكيمياء".
+- Biology: "مختبر الأحياء".
+
+Each subject must have its own laboratory tab.
+
+Do NOT create a separate general laboratory outside the subject pages.
+
+## 12. INTERACTIVE LESSON EXPLANATION
+
+The "شرح الدروس التفاعلي" tab must provide a direct conversational learning experience between the student and the smart tutor.
+
+It must NOT be just a static explanation page.
+
+Include:
+
+- Chat messages.
+- Student text input.
+- Microphone button.
+- Tutor responses.
+- Voice interaction visual states.
+- Lesson context.
+- Supporting illustrations when useful.
+
+The student must be able to:
+
+- Interrupt the tutor.
+- Ask questions at any time.
+- Request a simpler explanation.
+- Ask the tutor to repeat a difficult point.
+- Request examples.
+- Ask for clarification.
+
+The future tutor should adapt explanations to:
+- Student age.
+- Grade.
+- Academic level.
+- Understanding.
+- Learning difficulties.
+
+VOICE AND TEXT:
+
+Both voice and text are essential.
+
+The student must be able to switch freely between them.
+
+The future Voice Agent should support two-way speech and interruptions where technically supported by the provider.
+
+For this stage, represent these features visually only.
+
+LESSON SELECTION:
+
+The tutor must determine which lesson to explain based on the student's actual learning situation and what the student wants or needs to study.
+
+Do not automatically force the student to start from Unit 1.
+
+Consider previously completed lessons and the daily study plan.
+
+VISUAL SUPPORT:
+
+Use diagrams, pictures, examples, and illustrations when they genuinely help explain difficult concepts.
+
+Do not force images into every lesson.
+
+LESSON COMPLETION:
+
+After completing a lesson, immediately show:
+
+"ابدأ الاختبارات"
+
+The assessment must relate to that exact lesson.
+
+After the assessment, show:
+
+"الانتقال إلى الدرس الآخر"
+
+The next lesson must follow the student's daily plan and learning priorities.
+
+After completing all tasks for one subject, move to the next subject according to the daily schedule.
+
+## 13. SCHOOL BOOK TAB
+
+The tab must be titled:
+
+"الكتاب الدراسي"
+
+Do NOT call it "الكتاب الرقمي".
+
+Organize the school book into units:
+
+- الوحدة الأولى
+- الوحدة الثانية
+- الوحدة الثالثة
+- And so on.
+
+Each unit opens its own content.
+
+Display lessons separately inside each unit.
+
+Allow the student to open the PDF of a specific lesson.
+
+The PDF reader must support:
+
+- Page navigation.
+- Zoom in.
+- Zoom out.
+- Clear reading layout.
+
+The book is a reading reference.
+
+Do not add read/completed marking inside the book tab.
+
+## 14. ACTIVITIES AND GAMES TAB
+
+The tab must be titled:
+
+"الأنشطة والألعاب"
+
+IMPORTANT:
+
+Preserve the existing activities tab presentation shown in the current project and supplied reference screenshot.
+
+Keep the same general layout:
+
+- Page title.
+- Short description.
+- Activity cards.
+- Existing presentation style.
+- A button titled:
+
+"بدء الأنشطة التفاعلية"
+
+Activities should correspond to:
+- Student grade.
+- Subject.
+- Relevant lesson.
+
+Possible activity types:
+
+- Quizzes.
+- Matching.
+- Drag and drop.
+- Educational puzzles.
+- Interactive exercises.
+- Subject-specific educational games.
+
+Do not force all subjects to use the same activity format.
+
+## 15. ASSESSMENT AND EVALUATION TAB
+
+The tab must be titled:
+
+"الاختبارات والتقييم"
+
+Assessment is an automatic step in each lesson journey.
+
+It is NOT simply a separate page where students choose random tests.
+
+Each lesson must have its own assessment.
+
+LEARNING FLOW:
+
+1. Student completes the interactive lesson.
+2. Display "ابدأ الاختبارات".
+3. Student completes the assessment for that exact lesson.
+4. Display the result.
+5. Provide feedback.
+6. Calculate the reward.
+7. Display "الانتقال إلى الدرس الآخر".
+
+QUESTION TYPES:
+
+Choose suitable question formats based on the subject and lesson.
+
+Examples:
+
+- Mathematics: calculations and problem-solving.
+- Science: concepts and applications.
+- Arabic: reading comprehension and grammar.
+- English: vocabulary and grammar.
+
+Do not force a universal question format.
+
+The future Assessment Agent will choose appropriate questions and evaluate performance.
+
+ONE IMPROVEMENT ATTEMPT:
+
+If the student scores below the reward threshold, allow ONE improvement attempt only.
+
+Display one additional question related to the student's mistakes.
+
+If answered correctly, improve the final score accordingly.
+
+If answered incorrectly, do not allow another attempt.
+
+Do not provide unlimited attempts.
+
+RESULTS:
+
+Display:
+
+- Final score.
+- Correct answers.
+- Incorrect answers.
+- Feedback.
+- Areas requiring improvement.
+- Reward earned, if applicable.
+
+Keep previous assessment results available for the student and parent dashboard in the future implementation.
+
+## 16. REWARD SYSTEM
+
+Rewards are based on the final score after the single improvement attempt.
+
+Use these exact levels:
+
+- Below 60%: No reward.
+- 60%–79%: Ordinary fruit.
+- 80%–89%: Better fruit.
+- 90%–100%: Rare or special fruit.
+
+IMPORTANT:
+
+The learning path must advance after assessment completion regardless of the score.
+
+The student must NOT be blocked from progressing if the score is below 60%.
+
+Learning progression and rewards are separate systems.
+
+If the final score is below 60%, the student advances but receives no fruit or seed.
+
+Earned fruits and seeds are transferred to the virtual garden.
+
+## 17. VISUAL LEARNING PATH
+
+The "التقدم الدراسي" tab must display academic progress and a visual learning path.
+
+Use the attached learning path image as the primary visual reference.
+
+IMPORTANT:
+
+The path must be winding and visually engaging.
+
+Do NOT create a simple linear progress bar.
+
+Display all lessons in the subject as consecutive nodes along ONE continuous path.
+
+The path must cover the entire subject, including lessons from all units.
+
+Do NOT create a separate path for each unit.
+
+Each lesson must have its own node.
+
+NODE STATES:
+
+- Completed lessons: clearly marked as completed.
+- Current lesson: highlighted and accessible.
+- Future lessons: displayed as upcoming or locked.
+
+Use the SPARK color palette.
+
+Display reward fruits or seeds near qualifying nodes.
+
+The path must communicate the student's journey from the first lesson to the final lesson.
+
+Also display:
+
+- Completed lessons.
+- Remaining lessons.
+- Completed units.
+- Assessment results.
+
+## 18. PERSONAL VIRTUAL GARDEN
+
+Create a beautiful personal virtual garden for each student.
+
+The garden should grow with the student's academic achievements.
+
+Students should be able to:
+
+- Plant earned seeds.
+- Grow plants.
+- View fruits and rewards.
+- See the garden develop progressively.
+
+GARDEN BEHAVIOR:
+
+If the student remains absent or neglects learning for one or more days, plants should gradually begin to wilt.
+
+This must be gentle, not punitive.
+
+Do NOT permanently destroy plants.
+
+Do NOT delete previously earned rewards.
+
+When the student returns and studies again, they should be able to revive and care for the garden.
+
+The garden should communicate encouragement, growth, and new beginnings.
+
+GARDEN QUOTE:
+
+Display this exact Arabic quote on a beautiful decorative board inside the garden:
+
+"الحديقة ملكك إذا لم يعجبك ما نبت فيها، فاقتلعه من جذوره وازرع شيئًا آخر فحياتك ليست مقبرة للقرارات الخاطئة"
+
+Preserve the wording exactly as supplied.
+
+Do not rewrite or replace the quote.
+
+Choose a visually suitable location inside the garden.
+
+Use readable Arabic typography.
+
+GARDEN COMPANION:
+
+A small friendly 3D garden companion character may be included, separate from the main SPARK robot.
+
+It may visually:
+- Welcome the student.
+- Celebrate rewards.
+- Encourage planting.
+- Gently notify the student when plants need care.
+
+Keep it simple and consistent.
+
+Its future conversational behavior can reuse the Explanation and Interaction Agent.
+
+## 19. PARENT DASHBOARD
+
+The parent dashboard must be accessible from inside the student's account.
+
+CRITICAL:
+
+Do NOT create a separate parent login.
+
+Do NOT create an independent parent account.
+
+The parent dashboard is a section inside the student's account.
+
+It is a READ-ONLY monitoring interface.
+
+Parents must NOT be able to:
+
+- Modify the student's schedule.
+- Change learning priorities.
+- Interfere with tutor conversations.
+
+PARENT DASHBOARD CONTENT:
+
+Display:
+
+- Student academic progress.
+- Grades.
+- Performance by subject.
+- Completed and incomplete lessons.
+- Study time.
+- Daily schedule adherence.
+- Upcoming homework.
+- Upcoming examinations.
+- Weaknesses and areas requiring improvement.
+- Lessons the student has not understood well.
+- Repeated mistakes.
+- Suggested improvement areas.
+
+IMPORTANT:
+
+Focus on weaknesses and improvement needs.
+
+Do not create a separate strengths section.
+
+Use clear charts and progress indicators.
+
+## 20. NOTIFICATIONS
+
+Prepare the interface for future phone notifications, including when the student is outside the platform.
+
+Since SPARK is browser-based, prepare for future web push notification integration.
+
+Notifications should be scheduled automatically according to the student's daily study schedule.
+
+Do not require manual notification time configuration.
+
+Notification types:
+
+- Study time reminders.
+- Remaining daily task reminders.
+- Assessment reminders after lessons.
+- Congratulations for achievements and rewards.
+- Gentle garden care reminders.
+- Reminders after absence.
+
+For this stage, display representative notification designs only.
+
+Do not connect real push notifications.
+
+## 21. REMOVE UNNECESSARY FEATURES
+
+Do not create a separate student profile page.
+
+Basic student information may appear on the dashboard.
+
+Do not add:
+
+- A search feature.
+- An onboarding tour.
+- A separate parent login.
+- A standalone science laboratory.
+- A separate top-level activities section.
+- Quran.
+- Islamic Education.
+- The old "أقسام مخصصة" section.
+- Unrequested settings pages.
+- Unnecessary features not mentioned in this specification.
+
+Keep the platform focused and easy to navigate.
+
+## 22. FUTURE AI AGENT INTEGRATION
+
+The platform will eventually use three AI agents.
+
+The current task is NOT to connect them.
+
+Prepare the existing code structure for future integration without rebuilding the interface.
+
+AGENT 1: EXPLANATION AND INTERACTION AGENT
+
+Responsible for:
+
+- Conversational tutoring.
+- Lesson explanations.
+- Understanding student learning needs.
+- Daily planning conversations.
+- Understanding student responses.
+- Asking clarification questions.
+- Adapting explanations to the student's level.
+- Supporting garden encouragement conversations.
+
+AGENT 2: VOICE AGENT
+
+Responsible for:
+
+- Two-way speech interaction.
+- Listening to the student.
+- Delivering spoken responses.
+- Supporting interruptions where technically possible.
+- Switching between voice and text.
+
+AGENT 3: ASSESSMENT AGENT
+
+Responsible for:
+
+- Creating lesson-specific assessments.
+- Selecting suitable question types.
+- Evaluating student answers.
+- Calculating scores.
+- Identifying weaknesses.
+- Generating feedback.
+- Supporting the single improvement attempt.
+
+ARCHITECTURE REQUIREMENTS:
+
+- Keep the user interface separate from AI-specific logic.
+- Use modular components.
+- Keep future integration points clearly identifiable.
+- Avoid tightly coupling screens to one AI provider.
+- Organize future data models and service interfaces.
+- Never expose API keys in frontend code.
+- Do not implement AI agents now.
+- Do not create a backend or database now.
+
+The objective is to make future integration straightforward without rebuilding the existing UI.
+
+## 23. CURRENT DELIVERY SCOPE
+
+The current delivery is focused on completing and updating the existing user interface.
+
+Update the existing project to include or improve all required screens:
+
+- Pre-login landing page.
+- Login and registration.
+- Guardian question and conditional email field.
+- Grade selection.
+- Daily planning conversation.
+- Daily schedule.
+- Main dashboard.
+- Subject pages.
+- Interactive lesson interface.
+- School book interface.
+- Activities and games.
+- Assessments.
+- Visual learning path.
+- Virtual garden.
+- Parent dashboard.
+- Platform news and updates.
+- Notification interface.
+
+Do NOT implement:
+
+- Real AI responses.
+- Real voice recognition.
+- Real speech generation.
+- Backend services.
+- Database storage.
+- Real authentication.
+- Real push notifications.
+- External API integrations.
+
+Use representative sample content and visual placeholders where necessary.
+
+Preserve existing functionality that is not explicitly requested to change.
+
+## 24. FINAL QUALITY AND PRESERVATION CHECKLIST
+
+Before finishing, verify the following:
+
+1. The existing SPARK project has been updated, not replaced.
+2. Existing unrelated screens and functionality remain intact.
+3. Only explicitly requested changes have been applied.
+4. The platform uses the exact three official colors.
+5. Only the logo colors have been adapted.
+6. The logo is positioned in the specified upper-right location.
+7. The landing page is visual, light, and attractive to younger students.
+8. The landing page contains interactive animated icons.
+9. The planning conversation appears immediately after login.
+10. The daily schedule appears after planning.
+11. The student can edit the schedule within the agreed restrictions.
+12. The dashboard preserves its existing design.
+13. All subject tabs are present.
+14. The laboratory is located inside the appropriate science subjects.
+15. Quran, Islamic Education, and "أقسام مخصصة" are removed.
+16. The book is organized by units and lessons.
+17. Activities remain inside their subject pages.
+18. Each lesson has its own assessment.
+19. Only one improvement attempt is allowed.
+20. Rewards follow the exact score thresholds.
+21. The learning path is continuous and winding across the entire subject.
+22. The virtual garden includes the exact supplied quote.
+23. The parent dashboard is inside the student's account.
+24. Platform news is independent of the parent dashboard.
+25. Voice and text interaction interfaces are represented.
+26. The interface works on mobile, tablet, and desktop.
+27. No real AI agents or backend integrations have been added.
+
+If an existing feature is not mentioned in this specification, preserve it.
+
+If an implementation decision might destroy or significantly alter existing functionality, stop and ask for clarification.
+
+FINAL INSTRUCTION:
+
+Carefully inspect the EXISTING SPARK PROJECT, then apply the requested modifications while preserving everything else.
+
+Do not create a new project.
+
+Do not unnecessarily rebuild existing screens.
+
+Do not change the platform's official colors.
+
+Do not omit any requested requirement.
+
+The final result must be a polished, coherent, responsive update of the existing SPARK platform.

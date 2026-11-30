@@ -1,0 +1,6 @@
+{
+  "name": "SPARK — منصة التعليم الذكية",
+  "description": "منصة تعليمية ذكية لطلبة المدارس في الجمهورية اليمنية تعمل كمعلم افتراضي شخصي وفق المنهج الدراسي اليمني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
